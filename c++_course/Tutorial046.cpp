@@ -10,4 +10,22 @@ derived class need to pass arguments to the base class constructor.
 4. if both base and derved classes have constructors, base class constructor
 is exexuted.
 
+
+//                   constructors in multiple inheritance
+
+1. In multiple inheritance, base classes are constructed in the order in which
+they appear in the class declaration.
+2. In multilevel inheritance, the constructors are executed in the order of 
+inheritance.
+
+
+//                      spcial Case of virtual base class
+
+. The constructors for virtual base classes are invoked before an nonvirtual 
+base class.
+. if there are multiple virtual base classes, they are invoked in the order 
+declared.
+. any non- virtual base class are then constructed before the derived class
+constructor is executed.
+
 */
