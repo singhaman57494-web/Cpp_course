@@ -13,7 +13,7 @@ public:
         data1 = i;
         cout << "Base1 class constructor called!" << endl;
     }
-    void printdata(void)
+    void printdataBase1(void)
     {
         cout << "The value of data1 is " << data1 << endl;
     }
@@ -29,7 +29,7 @@ public:
         data2 = i;
         cout << "Base2 class constructor called!" << endl;
     }
-    void printdata(void)
+    void printdataBase2(void)
     {
         cout << "The value of data2 is " << data2 << endl;
     }
@@ -46,10 +46,19 @@ public:
         derived2 = d;
         cout << "derived class constructor called!" << endl;
     }
+    void printdataDerived(void)
+    {
+        cout << "The value of Derived1 is " << derived1 << endl;
+        cout << "The value of Derived2 is " << derived2 << endl;
+    }
 };
 
 int main()
 {
+    Derived der(1, 2, 3, 4);
+    der.printdataBase1();
+    der.printdataBase2();
+    der.printdataDerived();
 
     return 0;
 }
